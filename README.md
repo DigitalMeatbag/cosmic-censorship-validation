@@ -94,6 +94,10 @@ hash or dependency drift rather than bypassing validation. The actual run
 was performed once. Do not interpret this package as a guarantee of
 bit-identical rebuilds or as evidence of a second run.
 
+## Supplementary repeatability assessment
+
+A fresh-context Codex session repeated the v1.0.0 computational outcome on the same physical host, with a separate verification environment and documented operational deviations. See the [supplementary report](reports/repeatability-report.md), [machine-readable results](reports/repeatability-results.json) and [evidence inventory](repeatability/README.md). This is same-host repeatability, not independent third-party reproduction or exact procedural replication. The preceding historical description concerns the original run.
+
 ## Scope and limitations
 
 This project concerns the computational reproducibility of

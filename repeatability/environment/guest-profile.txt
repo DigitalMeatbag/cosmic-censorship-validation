@@ -1,0 +1,11 @@
+Linux guest-verifier 6.8.0-155-generic #155-Ubuntu SMP PREEMPT_DYNAMIC Wed Dec  2 12:32:28 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+28
+               total        used        free      shared  buff/cache   available
+Mem:        32859044      744984    32283932        1136      207968    32114060
+Swap:              0           0           0
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda1        96G   23G   74G  24% /
+uid=1000(verifier) gid=1000(verifier) groups=1000(verifier)
+MemTotal:       32859044 kB
+MemFree:        32283680 kB
+MemAvailable:   32113808 kB

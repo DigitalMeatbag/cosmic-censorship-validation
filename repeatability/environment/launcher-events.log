@@ -1,0 +1,5 @@
+2027-01-01T07:06:44.3514163Z Creating fresh sparse overlay; retained parent remains read-only through QEMU backing chain.
+2027-01-01T07:06:45.7185469Z Offline nonprivileged QEMU/KVM container running; no published ports.
+2027-01-01T07:07:07.5832758Z Starting authorized full proof wrapper; input hashes, manifest and isolation will be checked before target compilation.
+2027-01-01T08:27:43.6886857Z Verifier guest wrapper exit=0; copying original evidence.
+2027-01-01T08:27:48.7936186Z Baseline length and mtime unchanged: True

@@ -1,0 +1,81 @@
+{
+  "status": "successful_same_host_repeatability",
+  "original": {
+    "start_utc": "2027-01-01T04:07:41Z",
+    "end_utc": "2027-01-01T05:24:38Z",
+    "gnu_elapsed_seconds": 4617.0,
+    "elapsed_timestamp_seconds": 4617.0,
+    "user_cpu_seconds": 43014.12,
+    "system_cpu_seconds": 6684.12,
+    "gnu_time_max_rss_kib": 22255516,
+    "jobs": [
+      8924,
+      13218
+    ],
+    "comparator_exit": 0,
+    "wrapper_exit": 0,
+    "kernel_acceptance": {
+      "Lean": "accepted",
+      "Nanoda": "accepted"
+    },
+    "resource_samples": 77,
+    "highwater_samples": 153,
+    "cgroup_peak_bytes": 51415040000,
+    "qemu_vmhwm_kib": 49702096,
+    "max_failcnt": 0,
+    "host_min_available_kib": 495080,
+    "host_min_commit_free_kib": 345816,
+    "host_min_disk_free_bytes": 63790022656,
+    "host_max_wsl_rss_bytes": 53709533184,
+    "container_exit": 0,
+    "oom_killed": false,
+    "cpu_hours": 13.805
+  },
+  "replay": {
+    "start_utc": "2027-01-01T07:07:24Z",
+    "end_utc": "2027-01-01T08:27:43Z",
+    "gnu_elapsed_seconds": 4818.0,
+    "elapsed_timestamp_seconds": 4819.0,
+    "user_cpu_seconds": 43858.89,
+    "system_cpu_seconds": 6528.55,
+    "gnu_time_max_rss_kib": 22207432,
+    "jobs": [
+      8924,
+      13218
+    ],
+    "comparator_exit": 0,
+    "wrapper_exit": 0,
+    "kernel_acceptance": {
+      "Lean": "accepted",
+      "Nanoda": "accepted"
+    },
+    "resource_samples": 79,
+    "highwater_samples": 161,
+    "cgroup_peak_bytes": 34709917696,
+    "qemu_vmhwm_kib": 33661728,
+    "max_failcnt": 0,
+    "host_min_available_kib": 1539240,
+    "host_min_commit_free_kib": 611996,
+    "host_min_disk_free_bytes": 25048518656,
+    "host_max_wsl_rss_bytes": 48680787968,
+    "container_exit": 0,
+    "oom_killed": false,
+    "cpu_hours": 13.997
+  },
+  "original_assigned_mib": 50000,
+  "replay_assigned_mib": 32768,
+  "guest_vcpus_both": 28,
+  "replay_smoke_vcpus": 16,
+  "replay_smoke_assigned_mib": 50000,
+  "dependency_revisions": 59,
+  "upstream_compatibility_patch_records": 27,
+  "exact_end_to_end_replication": false,
+  "third_party_reproduction": false,
+  "semantic_or_physical_validation": false,
+  "wall_delta_seconds": 201.0,
+  "measurement_notes": {
+    "host_min_commit_free_kib": "minimum sampled host FreeVirtualMemory counter; proxy for commit headroom, not direct aggregate guest RAM",
+    "gnu_elapsed_seconds": "elapsed wall time as reported by GNU time; UTC timestamps have whole-second precision",
+    "cgroup_peak_bytes": "maximum observed launcher cgroup recorded high-water, distinct from GNU time maximum resident-set size"
+  }
+}

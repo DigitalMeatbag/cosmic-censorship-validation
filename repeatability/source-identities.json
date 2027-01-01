@@ -1,0 +1,21 @@
+{
+  "public_tag_commit": "d119d0d99d879b5d8620a8a81b512d89662199dd",
+  "public_manifest_sha256": "581369cb1da0c0d5cf21f5cec1fa3af3ab586a1de3d39d11537c489fc632575c",
+  "upstream_commit": "a2bbc6fd79ca59f967fa6599169d1e688ca75185",
+  "replay_retained_upstream_files": {
+    "lake-manifest.json": "b0848e3682e0e50761a717d4ea92a40321db8d695a22d3790b3e8b8b13814168",
+    "lean-toolchain": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b",
+    "ComparatorChallenges/CosmicCensorship.json": "43137044625bbed6577c0fe4107ab93362f06ef72b0c8ba35a2ae69aab041bfd",
+    "OAI/MathematicalPhysics/VacuumCollapse/CosmicCensorship/CosmicCensorship.lean": "050de50a1923da6e082752af00c58d815f501da0514edc67b75934772205ddd6",
+    "ComparatorChallenges/CosmicCensorship.lean": "f2c0662bcf1575d9d0ee7d7fee1c4aae8c54fb11fece34499c82e7117b497807"
+  },
+  "launch_input_hashes_verified": 7,
+  "binary_hashes": {
+    "comparator": "afa65e57a1770f5961efe7681626a9a1cd99705262421658abd30b705f66e4a2",
+    "lean4export": "8c5d64ba68f4d3a68b3bcb7e1c5f188e35ae573b29470b8d4530a62324c9ddd1",
+    "landrun": "bc637b7105bb0efc7ebea4ec4e3990820d743af7049c9fc8e0f287c3bad45a6d",
+    "nanoda_bin": "d5e3a8ebb5b13c6df0dfb5c27e6e256711ab58840164be53f88395e36278e4e9"
+  },
+  "private_index_entries_rechecked": 165,
+  "original_provenance_entries_rechecked": 60
+}

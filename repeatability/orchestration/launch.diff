@@ -1,0 +1,19 @@
+diff --git a/pub/scripts/phase-ii/launch.ps1 b/run/phase-ii/launch.ps1
+index f1ab3d5..f70d557 100644
+--- a/pub/scripts/phase-ii/launch.ps1
++++ b/run/phase-ii/launch.ps1
+@@ -2,11 +2,11 @@
+ $ErrorActionPreference='Stop'
+ $run=$PSScriptRoot
+ $root=Split-Path -Parent $run
+-$name='qp-cosmic-offline-verify'
+-$tag='guest-verifier:prep'
++$name='cc7318-offline-verify'
++$tag='cc7318-verifier:prep'
+ $disk='verification-run.qcow2'
+ $mount="type=bind,source=$root,target=/state"
+-$MemoryMiB=50000
++$MemoryMiB=32768
+ $Vcpus=28
+ $VirtualDiskGiB=100
+ function Log([string]$s){$line="$(Get-Date -AsUTC -Format o) $s"; $line | Tee-Object -FilePath (Join-Path $run 'launcher-events.log') -Append}

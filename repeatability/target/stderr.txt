@@ -1,0 +1,93 @@
+Running as unit: run-u2.service; invocation ID: <REDACTED>
+warning: PrimeNumberTheoremAnd: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/PrimeNumberTheoremAnd' has local changes
+warning: HexBareiss: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/HexBareiss' has local changes
+warning: lemmata: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/lemmata' has local changes
+warning: cslib: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/cslib' has local changes
+warning: complexitylib: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/complexitylib' has local changes
+warning: belyi: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/belyi' has local changes
+warning: formal-schemes: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/formal-schemes' has local changes
+warning: elliptic-curves: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/elliptic-curves' has local changes
+warning: tempered-fundamental-groups: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/tempered-fundamental-groups' has local changes
+warning: oka: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/oka' has local changes
+warning: orbicurve-cores: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/orbicurve-cores' has local changes
+warning: pi1: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/pi1' has local changes
+warning: heights: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/heights' has local changes
+warning: genl: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/genl' has local changes
+warning: tate-curves-theta: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/tate-curves-theta' has local changes
+warning: iut: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/iut' has local changes
+warning: gromov: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/gromov' has local changes
+warning: SphereEversion: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/SphereEversion' has local changes
+warning: schoenflies-lean: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/schoenflies-lean' has local changes
+warning: ClassFieldTheory: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/ClassFieldTheory' has local changes
+warning: AINTLIB: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/AINTLIB' has local changes
+warning: AbsorptionCutoff: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/AbsorptionCutoff' has local changes
+warning: StrongPNT: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/StrongPNT' has local changes
+warning: carleson: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/carleson' has local changes
+warning: rellich-kondrachov: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/rellich-kondrachov' has local changes
+warning: Zeta3Irrational: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/Zeta3Irrational' has local changes
+warning: fixed-point-theorems: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/fixed-point-theorems' has local changes
+[landrun:warn] 2027/01/01 07:07:37 kernel supports Landlock ABI v4, so these default restrictions are not enforced: device ioctl (ABI v5), pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10), abstract UNIX socket and signal scoping (ABI v6)
+warning: PrimeNumberTheoremAnd: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/PrimeNumberTheoremAnd' has local changes
+warning: HexBareiss: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/HexBareiss' has local changes
+warning: lemmata: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/lemmata' has local changes
+warning: cslib: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/cslib' has local changes
+warning: complexitylib: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/complexitylib' has local changes
+warning: belyi: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/belyi' has local changes
+warning: formal-schemes: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/formal-schemes' has local changes
+warning: elliptic-curves: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/elliptic-curves' has local changes
+warning: tempered-fundamental-groups: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/tempered-fundamental-groups' has local changes
+warning: oka: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/oka' has local changes
+warning: orbicurve-cores: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/orbicurve-cores' has local changes
+warning: pi1: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/pi1' has local changes
+warning: heights: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/heights' has local changes
+warning: genl: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/genl' has local changes
+warning: tate-curves-theta: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/tate-curves-theta' has local changes
+warning: iut: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/iut' has local changes
+warning: gromov: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/gromov' has local changes
+warning: SphereEversion: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/SphereEversion' has local changes
+warning: schoenflies-lean: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/schoenflies-lean' has local changes
+warning: ClassFieldTheory: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/ClassFieldTheory' has local changes
+warning: AINTLIB: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/AINTLIB' has local changes
+warning: AbsorptionCutoff: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/AbsorptionCutoff' has local changes
+warning: StrongPNT: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/StrongPNT' has local changes
+warning: carleson: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/carleson' has local changes
+warning: rellich-kondrachov: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/rellich-kondrachov' has local changes
+warning: Zeta3Irrational: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/Zeta3Irrational' has local changes
+warning: fixed-point-theorems: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/fixed-point-theorems' has local changes
+[landrun:warn] 2027/01/01 07:08:14 kernel supports Landlock ABI v4, so these default restrictions are not enforced: device ioctl (ABI v5), pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10), abstract UNIX socket and signal scoping (ABI v6)
+[landrun:warn] 2027/01/01 07:09:01 kernel supports Landlock ABI v4, so these default restrictions are not enforced: device ioctl (ABI v5), pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10), abstract UNIX socket and signal scoping (ABI v6)
+warning: PrimeNumberTheoremAnd: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/PrimeNumberTheoremAnd' has local changes
+warning: HexBareiss: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/HexBareiss' has local changes
+warning: lemmata: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/lemmata' has local changes
+warning: cslib: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/cslib' has local changes
+warning: complexitylib: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/complexitylib' has local changes
+warning: belyi: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/belyi' has local changes
+warning: formal-schemes: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/formal-schemes' has local changes
+warning: elliptic-curves: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/elliptic-curves' has local changes
+warning: tempered-fundamental-groups: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/tempered-fundamental-groups' has local changes
+warning: oka: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/oka' has local changes
+warning: orbicurve-cores: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/orbicurve-cores' has local changes
+warning: pi1: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/pi1' has local changes
+warning: heights: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/heights' has local changes
+warning: genl: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/genl' has local changes
+warning: tate-curves-theta: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/tate-curves-theta' has local changes
+warning: iut: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/iut' has local changes
+warning: gromov: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/gromov' has local changes
+warning: SphereEversion: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/SphereEversion' has local changes
+warning: schoenflies-lean: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/schoenflies-lean' has local changes
+warning: ClassFieldTheory: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/ClassFieldTheory' has local changes
+warning: AINTLIB: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/AINTLIB' has local changes
+warning: AbsorptionCutoff: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/AbsorptionCutoff' has local changes
+warning: StrongPNT: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/StrongPNT' has local changes
+warning: carleson: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/carleson' has local changes
+warning: rellich-kondrachov: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/rellich-kondrachov' has local changes
+warning: Zeta3Irrational: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/Zeta3Irrational' has local changes
+warning: fixed-point-theorems: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/fixed-point-theorems' has local changes
+[landrun:warn] 2027/01/01 07:37:28 kernel supports Landlock ABI v4, so these default restrictions are not enforced: device ioctl (ABI v5), pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10), abstract UNIX socket and signal scoping (ABI v6)
+[landrun:warn] 2027/01/01 07:45:56 kernel supports Landlock ABI v4, so these default restrictions are not enforced: device ioctl (ABI v5), pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10), abstract UNIX socket and signal scoping (ABI v6)
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 1h 20min 18.421s
+CPU time consumed: 13h 59min 49.058s
+Memory peak: 256.0K
+Memory swap peak: 0B

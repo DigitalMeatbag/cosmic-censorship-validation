@@ -1,0 +1,7 @@
+59/59 package commits match; 27 upstream compatibility patch files reverse-check
+ComparatorChallenges.CosmicCensorship: 1 reachable local modules, ~737 source lines, 1 distinct external import labels (lexical approximation, not a build trace)
+OAI.MathematicalPhysics.VacuumCollapse.CosmicCensorship.CosmicCensorship: 4295 reachable local modules, ~2410596 source lines, 466 distinct external import labels (lexical approximation, not a build trace)
+No root-project .lake/build directory; target has not been compiled in setup.
+{"timestamp": {"seconds": 1798787062, "microseconds": 370753}, "event": "POWERDOWN"}
+0
+{"Status":"exited","Running":false,"Paused":false,"Restarting":false,"OOMKilled":false,"Dead":false,"Pid":0,"ExitCode":0,"Error":"","StartedAt":"2027-01-01T06:55:12.073120253Z","FinishedAt":"2027-01-01T07:04:28.49327184Z"}
