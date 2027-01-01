@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25859188.svg)](https://doi.org/10.5281/zenodo.25859188)
 
-**Anthony Vargo - Quantum Pineapple LLC**
+**Anthony Vargo - Quantum Pineapple LLC** · [ORCID 0009-0003-6273-5176](https://orcid.org/0009-0003-6273-5176)
 
 ## Objective
 
