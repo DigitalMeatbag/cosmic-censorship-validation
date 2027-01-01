@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the archived verification report."
+title: "Cosmic Censorship Validation"
+authors:
+  - family-names: Vargo
+    given-names: Anthony
+    affiliation: Quantum Pineapple LLC
+version: "1.0.0"
+repository-code: "https://github.com/DigitalMeatbag/cosmic-censorship-validation"
+preferred-citation:
+  type: report
+  title: "Independent Dual-Kernel Verification of OpenAI's Cosmic Censorship Formalization"
+  authors:
+    - family-names: Vargo
+      given-names: Anthony
+  institution:
+    name: Quantum Pineapple LLC
+  year: 2027
+  version: "1.0.0"
+  doi: "10.5281/zenodo.25859188"

@@ -1,5 +1,7 @@
 # Independent Verification of OpenAI's Cosmic Censorship Formalization
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25859188.svg)](https://doi.org/10.5281/zenodo.25859188)
+
 **Anthony Vargo - Quantum Pineapple LLC**
 
 ## Objective
