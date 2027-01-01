@@ -1,0 +1,8 @@
+﻿*.vhdx
+*.qcow2
+*.iso
+*.img
+*.pem
+*.key
+.env
+.lake/
