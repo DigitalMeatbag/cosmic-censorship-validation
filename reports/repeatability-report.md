@@ -3,7 +3,6 @@
 **Anthony Vargo · Quantum Pineapple LLC**  
 **ORCID:** [0009-0003-6273-5176](https://orcid.org/0009-0003-6273-5176)  
 **Experiment date:** 1 January 2027 UTC  
-**Status:** supplementary manuscript prepared for human review; not a new archived publication.  
 **Related publication:** [Independent Dual-Kernel Verification of OpenAI's Cosmic Censorship Formalization, v1.0.0](https://doi.org/10.5281/zenodo.25859188).
 
 ## Abstract
@@ -84,15 +83,15 @@ The two replay offline positives occurred at 50,000 MiB and 16 vCPUs before the 
 - Initial comparison of raw quoted package identifiers produced apparent name mismatches; canonical guillemet stripping resolves them. Dynamic packages/caches and example host assumptions may fail later. Neither suppressed SSH retry details nor every tool action is recoverable. No complete unchanged, literal end-to-end procedure execution was demonstrated.
 - Same human-directed project, hardware, Docker engine, shared verifier machinery, public expected results, two nonrandomized invocations, changed memory and nonmatching synthetic profiles limit generalization. The exercise does not independently authenticate the private historical run, validate formal definitions or physical interpretation, establish kernel/exporter soundness, review the underlying mathematics or show third-party replication.
 
-## Recommendations and publication disposition
+## Recommendations and relationship to the archive
 
-Separate archival scripts from a new user-facing runbook; make namespace and resources explicit, automate the manual completion step, correct stale commentary, test name collisions and matching-profile synthetic controls, improve disk/commit estimates and key storage, add trusted statement hash gate, preserve dependency availability and provide machine-readable outcome validation. These are recommendations, not implemented fixes. No additional full verification run is authorized or needed for this manuscript.
+Separate archival scripts from a new user-facing runbook; make namespace and resources explicit, automate the manual completion step, correct stale commentary, test name collisions and matching-profile synthetic controls, improve disk/commit estimates and key storage, add trusted statement hash gate, preserve dependency availability and provide machine-readable outcome validation. These are recommendations, not implemented fixes. No additional full verification run was performed for this supplement.
 
-Recommend supplementary material in the existing GitHub repository after human review. Preserve v1.0.0, its DOI and the original historical report unchanged. A Zenodo version is appropriate only if deliberately publishing an expanded archived edition ([record versions](https://help.zenodo.org/docs/deposit/manage-versions/), [file management](https://help.zenodo.org/docs/deposit/manage-files/)); a distinct, related record may be justified if the supplementary study/data merit independent citation and durable archival access, with an IsSupplementTo relation and its own DOI, not the original DOI ([metadata relations](https://help.zenodo.org/docs/vcs/describe-software/zenodo-json/)). Avoid unnecessary duplicate publication. The existing version DOI resolves to the original report; [DataCite](https://api.datacite.org/dois/10.5281/zenodo.25859188) links it to concept DOI 10.5281/zenodo.25859187. No publication, release, or DOI action has been taken.
+This report and its supporting evidence supplement the original v1.0.0 publication in the existing GitHub repository. The original archived report, version DOI [10.5281/zenodo.25859188](https://doi.org/10.5281/zenodo.25859188), and concept DOI [10.5281/zenodo.25859187](https://doi.org/10.5281/zenodo.25859187) are unchanged. The version DOI identifies the original report, not this supplement; no separate DOI or Zenodo version is assigned to the supplement.
 
 ## AI assistance and responsibilities
 
-Anthony Vargo directed the original verification and instructed a fresh Codex session to attempt the same published procedure without private prior context. The agent executed the replay, selected and documented operational adaptations, and wrote the private assessment. AI assistance also reconciled stored evidence and prepared this supplement. The human author is responsible for methodological scope, attribution, accuracy, review and publication decisions; the kernel decisions are recorded tool outputs, not model judgments. The original upstream authors retain credit for the paper and proof. This draft awaits human approval; it is not evidence of human peer review.
+Anthony Vargo directed the original verification and instructed a fresh Codex session to attempt the same published procedure without private prior context. The agent executed the replay, selected and documented operational adaptations, and wrote the private assessment. AI assistance also reconciled stored evidence and prepared this supplement. The human author is responsible for methodological scope, attribution, accuracy, review and publication decisions; the kernel decisions are recorded tool outputs, not model judgments. The original upstream authors retain credit for the paper and proof. The evidence review is not independent human peer review.
 
 ## Evidence inventory
 

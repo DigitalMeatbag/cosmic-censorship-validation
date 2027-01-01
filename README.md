@@ -90,13 +90,15 @@ manifest, dependency audit and recorded resource samples are included. The
 scripts preserve the original experiment's settings, not universal minimum
 resource requirements. Disk and host memory commitment require substantial
 headroom. A fresh distribution/toolchain rebuild can differ; investigate
-hash or dependency drift rather than bypassing validation. The actual run
-was performed once. Do not interpret this package as a guarantee of
-bit-identical rebuilds or as evidence of a second run.
+hash or dependency drift rather than bypassing validation. The archived
+[v1.0.0 release](https://github.com/DigitalMeatbag/cosmic-censorship-validation/tree/v1.0.0)
+records one run and does not itself provide evidence of a second run or
+guarantee bit-identical rebuilds. The subsequent same-host assessment is
+documented separately below.
 
 ## Supplementary repeatability assessment
 
-A fresh-context Codex session repeated the v1.0.0 computational outcome on the same physical host, with a separate verification environment and documented operational deviations. See the [supplementary report](reports/repeatability-report.md), [machine-readable results](reports/repeatability-results.json) and [evidence inventory](repeatability/README.md). This is same-host repeatability, not independent third-party reproduction or exact procedural replication. The preceding historical description concerns the original run.
+A fresh-context Codex session repeated the v1.0.0 computational outcome on the same physical host, with a separate verification environment and documented operational deviations. See the [supplementary report](reports/repeatability-report.md), [machine-readable results](reports/repeatability-results.json) and [evidence inventory](repeatability/README.md). This is same-host repeatability, not independent third-party reproduction or exact procedural replication. The supplement is a separate addition to this repository; the archived v1.0.0 report and its DOI remain unchanged.
 
 ## Scope and limitations
 

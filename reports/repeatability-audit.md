@@ -1,6 +1,6 @@
 # Supplementary evidence audit and review record
 
-Scope: documentation-driven intent/specification derived from the human brief; build the supplement only; review and remediate evidence and claims; evaluate and hand off for human decision. No new experiment, engineering remediation or external write.
+Scope: documentation-driven specification, evidence reconciliation, preparation of the supplement, adversarial review and remediation. No new experiment or engineering remediation was performed.
 
 ## Validation
 
@@ -10,10 +10,10 @@ Scope: documentation-driven intent/specification derived from the human brief; b
 - Compared copied public and replay scripts: six PowerShell scripts differed; retained guest shell and Python scripts were unchanged. The differences are in the changes transcript. This is not a proof of actual runtime contents.
 - Reviewed readiness control logs, isolated launch configuration and target preflight. Controls preceded the target-memory reduction; no matching-profile synthetic control was executed.
 - Scanned new evidence for personal Windows paths, host alias, SSH key material, credential-like tokens, private network addresses and container/service IDs. Removed the target's standalone container ID, resource stats' nested Docker ID, personal paths, service invocation IDs and guest hostname where present. Selected a limited set of preparation and smoke transcript lines; omissions are documented. Pattern checks and review do not certify absence of all sensitive data.
-- A fresh-context adversarial reviewer separately checked local evidence and candidate claims. Findings prompted redaction of the standalone Docker identifier and clarification of which retained scripts were covered by launch hash gates. The reviewer did not inspect admission metadata or the external DOI; those were separately checked by the coordinating assistant.
+- A fresh-context adversarial reviewer separately checked local evidence and the supplement's claims. Findings prompted redaction of the standalone Docker identifier and clarification of which retained scripts were covered by launch hash gates. The reviewer did not inspect admission metadata or the external DOI; those were separately checked by the coordinating assistant.
 - The offline validator recomputes manifest and destination checksums, raw outcome/timing/resource summaries, dependency and recorded tool hashes, controls, structured data and relative links. Run python repeatability/validate-evidence.py. Verification of private source hashes requires the retained private workspaces and permission. The validator does not run the formal proof or use the network.
 
-## Open limitations and decision
+## Limitations and archival relationship
 
-This is successful same-host computational outcome repeatability, not exact procedural replication or independent third-party validation. Original and replay workspaces remain untouched. No guest-disk or binary extraction; no fresh verifier execution; no proof of model knowledge isolation, physical interpretation, semantics, or security. Human author approval and any future engineering fixes remain separate. Recommend the supplement in the existing GitHub repository after review; leave original v1.0.0 and Zenodo untouched unless a later archival decision warrants action.
+This is successful same-host computational outcome repeatability, not exact procedural replication or independent third-party validation. Original and replay workspaces remain untouched. No guest-disk or binary extraction; no fresh verifier execution; no proof of model knowledge isolation, physical interpretation, semantics, or security. This supplement documents the subsequent repeatability assessment alongside the archived v1.0.0 report. The existing [version DOI](https://doi.org/10.5281/zenodo.25859188) identifies the original report; no archival record or new DOI is introduced by this supplement. Future engineering fixes are outside its scope.
 
