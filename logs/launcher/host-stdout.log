@@ -1,0 +1,28 @@
+2027-01-01T04:06:59.1124625Z Creating fresh sparse overlay; retained parent remains read-only through QEMU backing chain.
+Formatting '/state/verification-run.qcow2', fmt=qcow2 cluster_size=65536 extended_l2=off compression_type=zlib size=107374182400 backing_file=/state/guest.qcow2 backing_fmt=qcow2 lazy_refcounts=off refcount_bits=16
+652a8f472cd2c437cee28fe07e5b94c8bc0e90628de00f5bff055365479c2c4d
+2027-01-01T04:07:00.5244720Z Offline nonprivileged QEMU/KVM container running; no published ports.
+2027-01-01T04:07:22.4742083Z Starting authorized full proof wrapper; input hashes, manifest and isolation will be checked before target compilation.
+lake-manifest.json: OK
+lean-toolchain: OK
+ComparatorChallenges/CosmicCensorship.json: OK
+OAI/MathematicalPhysics/VacuumCollapse/CosmicCensorship/CosmicCensorship.lean: OK
+59/59 package commits match; 27 upstream compatibility patch files reverse-check
+ComparatorChallenges.CosmicCensorship: 1 reachable local modules, ~737 source lines, 1 distinct external import labels (lexical approximation, not a build trace)
+OAI.MathematicalPhysics.VacuumCollapse.CosmicCensorship.CosmicCensorship: 4295 reachable local modules, ~2410596 source lines, 466 distinct external import labels (lexical approximation, not a build trace)
+No root-project .lake/build directory; target has not been compiled in setup.
+/home/verifier/.local/bin/comparator: OK
+/home/verifier/.local/bin/lean4export: OK
+/home/verifier/.local/bin/landrun: OK
+/home/verifier/.local/bin/nanoda_bin: OK
+Running as unit: run-u0.service; invocation ID: 0051ba0dce8146a3b1f9f4df0758aaaf
+[Errno 97] Address family not supported by protocol
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 17ms
+CPU time consumed: 17ms
+Memory peak: 256.0K
+Memory swap peak: 0B
+2027-01-01T05:24:39.2507668Z Verifier guest wrapper exit=0; copying original evidence.
+{"timestamp": {"seconds": 1798781080, "microseconds": 196679}, "event": "POWERDOWN"}
+2027-01-01T05:25:31.8684714Z Baseline length and mtime unchanged: True

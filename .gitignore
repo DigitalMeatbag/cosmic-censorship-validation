@@ -1,4 +1,4 @@
-﻿*.vhdx
+*.vhdx
 *.qcow2
 *.iso
 *.img
@@ -6,3 +6,10 @@
 *.key
 .env
 .lake/
+
+# Locally generated verification credentials and runtime artifacts
+vm-ssh
+vm-ssh.pub
+known_hosts
+*.qcow2.part
+*.img.part

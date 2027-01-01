@@ -1,0 +1,17 @@
+{
+  "guest_vcpus": 28,
+  "host_disk_free_bytes": 107332108288,
+  "upstream_commit": "a2bbc6fd79ca59f967fa6599169d1e688ca75185",
+  "baseline_length": 23241359360,
+  "challenge": "ComparatorChallenges/CosmicCensorship.json",
+  "engine_cpus": 32,
+  "engine_memory_bytes": 56855666688,
+  "disk_gib": 100,
+  "guest_assigned_mib": 50000,
+  "physical_memory_kib": 66213240,
+  "baseline_file": "guest.qcow2",
+  "baseline_mtime_utc": "2027-01-01T03:50:02.9990219Z",
+  "commit_available_kib": 29204832,
+  "available_memory_kib": 33525932,
+  "started_utc": "2027-01-01T04:06:58.4244780Z"
+}

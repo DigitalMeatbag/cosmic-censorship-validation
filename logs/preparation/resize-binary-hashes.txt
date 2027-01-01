@@ -1,0 +1,4 @@
+afa65e57a1770f5961efe7681626a9a1cd99705262421658abd30b705f66e4a2  /home/verifier/.local/bin/comparator
+8c5d64ba68f4d3a68b3bcb7e1c5f188e35ae573b29470b8d4530a62324c9ddd1  /home/verifier/.local/bin/lean4export
+bc637b7105bb0efc7ebea4ec4e3990820d743af7049c9fc8e0f287c3bad45a6d  /home/verifier/.local/bin/landrun
+d5e3a8ebb5b13c6df0dfb5c27e6e256711ab58840164be53f88395e36278e4e9  /home/verifier/.local/bin/nanoda_bin

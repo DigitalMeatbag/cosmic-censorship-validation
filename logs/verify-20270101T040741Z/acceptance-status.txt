@@ -1,0 +1,1 @@
+Both kernels accepted per Comparator output

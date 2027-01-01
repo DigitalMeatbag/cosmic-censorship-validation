@@ -1,0 +1,234 @@
+Formatting '/state/offline-smoke-48g.qcow2', fmt=qcow2 cluster_size=65536 extended_l2=off compression_type=zlib size=107374182400 backing_file=/state/guest.qcow2 backing_fmt=qcow2 lazy_refcounts=off refcount_bits=16
+eacffbd22e84c6d9f885aa3a3802c8e4f9086260d970e792c7be5c432b738623
+2027-01-01T04:00:18Z
+6.8.0-155-generic
+16
+               total        used        free      shared  buff/cache   available
+Mem:            47Gi       758Mi        47Gi       1.1Mi       221Mi        47Gi
+Swap:             0B          0B          0B
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda1        96G   23G   74G  24% /
+Guest memory GiB: 47.8584
+Landlock ABI 4
+[landrun:warn] 2027/01/01 04:00:18 kernel supports Landlock ABI v4, so these default restrictions are not enforced: device ioctl (ABI v5), pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10), abstract UNIX socket and signal scoping (ABI v6)
+sh: 1: cannot create /home/verifier/qp-cosmic/smoke/resize-denied/protected: Permission denied
+PASS: Landrun allow and deny
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Lake version 5.0.0-src+5045d00 (Lean version 4.34.1)
+elan 4.5.0 (36ddaff58 2026-11-30)
+landrun version 0.2.1
+/home/verifier/.local/bin/comparator: OK
+/home/verifier/.local/bin/lean4export: OK
+/home/verifier/.local/bin/landrun: OK
+/home/verifier/.local/bin/nanoda_bin: OK
+59/59 package commits match; 27 upstream compatibility patch files reverse-check
+ComparatorChallenges.CosmicCensorship: 1 reachable local modules, ~737 source lines, 1 distinct external import labels (lexical approximation, not a build trace)
+OAI.MathematicalPhysics.VacuumCollapse.CosmicCensorship.CosmicCensorship: 4295 reachable local modules, ~2410596 source lines, 466 distinct external import labels (lexical approximation, not a build trace)
+No root-project .lake/build directory; target has not been compiled in setup.
+PASS: Dependency audit identical to original
+warning: PrimeNumberTheoremAnd: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/PrimeNumberTheoremAnd' has local changes
+warning: HexBareiss: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/HexBareiss' has local changes
+warning: lemmata: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/lemmata' has local changes
+warning: cslib: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/cslib' has local changes
+warning: complexitylib: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/complexitylib' has local changes
+warning: belyi: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/belyi' has local changes
+warning: formal-schemes: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/formal-schemes' has local changes
+warning: elliptic-curves: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/elliptic-curves' has local changes
+warning: tempered-fundamental-groups: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/tempered-fundamental-groups' has local changes
+warning: oka: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/oka' has local changes
+warning: orbicurve-cores: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/orbicurve-cores' has local changes
+warning: pi1: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/pi1' has local changes
+warning: heights: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/heights' has local changes
+warning: genl: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/genl' has local changes
+warning: tate-curves-theta: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/tate-curves-theta' has local changes
+warning: iut: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/iut' has local changes
+warning: gromov: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/gromov' has local changes
+warning: SphereEversion: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/SphereEversion' has local changes
+warning: schoenflies-lean: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/schoenflies-lean' has local changes
+warning: ClassFieldTheory: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/ClassFieldTheory' has local changes
+warning: AINTLIB: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/AINTLIB' has local changes
+warning: AbsorptionCutoff: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/AbsorptionCutoff' has local changes
+warning: StrongPNT: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/StrongPNT' has local changes
+warning: carleson: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/carleson' has local changes
+warning: rellich-kondrachov: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/rellich-kondrachov' has local changes
+warning: Zeta3Irrational: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/Zeta3Irrational' has local changes
+warning: fixed-point-theorems: repository '/home/verifier/qp-cosmic/math/lean/.lake/packages/fixed-point-theorems' has local changes
+Current branch: HEAD
+Using cache from origin: (some leanprover-community/mathlib4)
+No files to download
+Already decompressed 8908 file(s)
+Already decompressed 8908 file(s)
+lake-manifest.json: OK
+lean-toolchain: OK
+ComparatorChallenges/CosmicCensorship.json: OK
+OAI/MathematicalPhysics/VacuumCollapse/CosmicCensorship/CosmicCensorship.lean: OK
+Offline probe blocked: [Errno 101] Network is unreachable
+Running as unit: run-u0.service; invocation ID: 1fd7cc652a844e3da76c9b67a8ec1b57
+[Errno 97] Address family not supported by protocol
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 20ms
+CPU time consumed: 20ms
+Memory peak: 260.0K
+Memory swap peak: 0B
+Running as unit: run-u2.service; invocation ID: c2e6bda76a054cacb4f8e017b62633d5
+info: qp_smoke: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+Building Challenge
+[landrun:warn] 2027/01/01 04:01:33 kernel supports Landlock ABI v4, so these default restrictions are not enforced: device ioctl (ABI v5), pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10), abstract UNIX socket and signal scoping (ABI v6)
+ΓÜá [2/3] Built Challenge (218ms)
+warning: Challenge.lean:1:8: declaration uses `sorry`
+Build completed successfully (3 jobs).
+[landrun:warn] 2027/01/01 04:01:33 kernel supports Landlock ABI v4, so these default restrictions are not enforced: device ioctl (ABI v5), pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10), abstract UNIX socket and signal scoping (ABI v6)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, smoke, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+[landrun:warn] 2027/01/01 04:01:34 kernel supports Landlock ABI v4, so these default restrictions are not enforced: device ioctl (ABI v5), pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10), abstract UNIX socket and signal scoping (ABI v6)
+Γ£ö [2/3] Built Solution (189ms)
+Build completed successfully (3 jobs).
+[landrun:warn] 2027/01/01 04:01:34 kernel supports Landlock ABI v4, so these default restrictions are not enforced: device ioctl (ABI v5), pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10), abstract UNIX socket and signal scoping (ABI v6)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, smoke, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running nanoda kernel on solution
+[landrun:warn] 2027/01/01 04:01:35 kernel supports Landlock ABI v4, so these default restrictions are not enforced: device ioctl (ABI v5), pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10), abstract UNIX socket and signal scoping (ABI v6)
+nanoda kernel accepts the solution
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!
+	Command being timed: "lake env comparator config.json"
+	User time (seconds): 0.99
+	System time (seconds): 1.41
+	Percent of CPU this job got: 112%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.13
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 742904
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 36
+	Minor (reclaiming a frame) page faults: 292717
+	Voluntary context switches: 1800
+	Involuntary context switches: 72
+	Swaps: 0
+	File system inputs: 37704
+	File system outputs: 2072
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 2.142s
+CPU time consumed: 2.416s
+Memory peak: 256.0K
+Memory swap peak: 0B
+nanoda kernel accepts the solution
+Lean default kernel accepts the solution
+Running as unit: run-u3.service; invocation ID: f95f16f60ca344bf975fd0ef41f379cd
+info: qp_smoke: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+Building Challenge
+[landrun:warn] 2027/01/01 04:01:35 kernel supports Landlock ABI v4, so these default restrictions are not enforced: device ioctl (ABI v5), pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10), abstract UNIX socket and signal scoping (ABI v6)
+ΓÜá [2/3] Built Challenge (180ms)
+warning: Challenge.lean:1:8: declaration uses `sorry`
+Build completed successfully (3 jobs).
+[landrun:warn] 2027/01/01 04:01:35 kernel supports Landlock ABI v4, so these default restrictions are not enforced: device ioctl (ABI v5), pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10), abstract UNIX socket and signal scoping (ABI v6)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, smoke, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+[landrun:warn] 2027/01/01 04:01:36 kernel supports Landlock ABI v4, so these default restrictions are not enforced: device ioctl (ABI v5), pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10), abstract UNIX socket and signal scoping (ABI v6)
+Γ£ö [2/3] Built Solution (188ms)
+Build completed successfully (3 jobs).
+[landrun:warn] 2027/01/01 04:01:36 kernel supports Landlock ABI v4, so these default restrictions are not enforced: device ioctl (ABI v5), pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10), abstract UNIX socket and signal scoping (ABI v6)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, smoke, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+uncaught exception: Illegal axiom detected: 'unauthorizedSmokeAxiom'
+Command exited with non-zero status 1
+	Command being timed: "lake env comparator config.json"
+	User time (seconds): 1.02
+	System time (seconds): 1.40
+	Percent of CPU this job got: 121%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.00
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 743160
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 297661
+	Voluntary context switches: 1653
+	Involuntary context switches: 74
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 144
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+Finished with result: exit-code
+Main processes terminated with: code=exited/status=1
+Service runtime: 2.003s
+CPU time consumed: 2.429s
+Memory peak: 344.0K
+Memory swap peak: 0B
+uncaught exception: Illegal axiom detected: 'unauthorizedSmokeAxiom'
+PASS: offline dual-kernel positive fixture and unauthorized axiom rejection; target untouched
+Running as unit: run-u4.service; invocation ID: 9c605a28e29241b0b52408651ce72f36
+info: qp_smoke: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+Building Challenge
+[landrun:warn] 2027/01/01 04:01:37 kernel supports Landlock ABI v4, so these default restrictions are not enforced: device ioctl (ABI v5), pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10), abstract UNIX socket and signal scoping (ABI v6)
+ΓÜá [2/3] Built Challenge (186ms)
+warning: Challenge.lean:1:8: declaration uses `sorry`
+Build completed successfully (3 jobs).
+[landrun:warn] 2027/01/01 04:01:37 kernel supports Landlock ABI v4, so these default restrictions are not enforced: device ioctl (ABI v5), pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10), abstract UNIX socket and signal scoping (ABI v6)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, smoke, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+[landrun:warn] 2027/01/01 04:01:38 kernel supports Landlock ABI v4, so these default restrictions are not enforced: device ioctl (ABI v5), pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10), abstract UNIX socket and signal scoping (ABI v6)
+Γ£ö [2/3] Built Solution (199ms)
+Build completed successfully (3 jobs).
+[landrun:warn] 2027/01/01 04:01:38 kernel supports Landlock ABI v4, so these default restrictions are not enforced: device ioctl (ABI v5), pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10), abstract UNIX socket and signal scoping (ABI v6)
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, smoke, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running nanoda kernel on solution
+[landrun:warn] 2027/01/01 04:01:39 kernel supports Landlock ABI v4, so these default restrictions are not enforced: device ioctl (ABI v5), pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10), abstract UNIX socket and signal scoping (ABI v6)
+nanoda kernel accepts the solution
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!
+	Command being timed: "lake env comparator config.json"
+	User time (seconds): 0.99
+	System time (seconds): 1.33
+	Percent of CPU this job got: 113%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.05
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 742388
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 290484
+	Voluntary context switches: 1602
+	Involuntary context switches: 71
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 2072
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 2.055s
+CPU time consumed: 2.330s
+Memory peak: 348.0K
+Memory swap peak: 0B
+nanoda kernel accepts the solution
+Lean default kernel accepts the solution
+lake-manifest.json: OK
+lean-toolchain: OK
+ComparatorChallenges/CosmicCensorship.json: OK
+OAI/MathematicalPhysics/VacuumCollapse/CosmicCensorship/CosmicCensorship.lean: OK
+PASS: resized 48-GiB readiness; no target proof compilation
+{"timestamp": {"seconds": 1798776100, "microseconds": 776363}, "event": "POWERDOWN"}

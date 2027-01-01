@@ -1,0 +1,8 @@
+{
+  "launch_utc": "2027-01-01T04:06:58.4244780Z",
+  "finished_utc": "2027-01-01T05:25:31.8697692Z",
+  "status": "finished",
+  "baseline_metadata_unchanged": true,
+  "container": "qp-cosmic-offline-verify",
+  "wrapper_exit": 0
+}

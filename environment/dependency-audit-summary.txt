@@ -1,0 +1,4 @@
+59/59 package commits match; 27 upstream compatibility patch files reverse-check
+ComparatorChallenges.CosmicCensorship: 1 reachable local modules, ~737 source lines, 1 distinct external import labels (lexical approximation, not a build trace)
+OAI.MathematicalPhysics.VacuumCollapse.CosmicCensorship.CosmicCensorship: 4295 reachable local modules, ~2410596 source lines, 466 distinct external import labels (lexical approximation, not a build trace)
+No root-project .lake/build directory; target has not been compiled in setup.

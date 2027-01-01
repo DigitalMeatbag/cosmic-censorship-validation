@@ -1,0 +1,20 @@
+lake-manifest.json: OK
+lean-toolchain: OK
+ComparatorChallenges/CosmicCensorship.json: OK
+OAI/MathematicalPhysics/VacuumCollapse/CosmicCensorship/CosmicCensorship.lean: OK
+59/59 package commits match; 27 upstream compatibility patch files reverse-check
+ComparatorChallenges.CosmicCensorship: 1 reachable local modules, ~737 source lines, 1 distinct external import labels (lexical approximation, not a build trace)
+OAI.MathematicalPhysics.VacuumCollapse.CosmicCensorship.CosmicCensorship: 4295 reachable local modules, ~2410596 source lines, 466 distinct external import labels (lexical approximation, not a build trace)
+No root-project .lake/build directory; target has not been compiled in setup.
+/home/verifier/.local/bin/comparator: OK
+/home/verifier/.local/bin/lean4export: OK
+/home/verifier/.local/bin/landrun: OK
+/home/verifier/.local/bin/nanoda_bin: OK
+Running as unit: run-u0.service; invocation ID: 0051ba0dce8146a3b1f9f4df0758aaaf
+[Errno 97] Address family not supported by protocol
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 17ms
+CPU time consumed: 17ms
+Memory peak: 256.0K
+Memory swap peak: 0B

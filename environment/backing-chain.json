@@ -1,0 +1,65 @@
+[
+    {
+        "backing-filename-format": "qcow2",
+        "virtual-size": 107374182400,
+        "filename": "/state/verification-run.qcow2",
+        "cluster-size": 65536,
+        "format": "qcow2",
+        "actual-size": 200704,
+        "format-specific": {
+            "type": "qcow2",
+            "data": {
+                "compat": "1.1",
+                "compression-type": "zlib",
+                "lazy-refcounts": false,
+                "refcount-bits": 16,
+                "corrupt": false,
+                "extended-l2": false
+            }
+        },
+        "full-backing-filename": "/state/guest.qcow2",
+        "backing-filename": "/state/guest.qcow2",
+        "dirty-flag": false
+    },
+    {
+        "backing-filename-format": "qcow2",
+        "virtual-size": 77309411328,
+        "filename": "/state/guest.qcow2",
+        "cluster-size": 65536,
+        "format": "qcow2",
+        "actual-size": 23241359360,
+        "format-specific": {
+            "type": "qcow2",
+            "data": {
+                "compat": "1.1",
+                "compression-type": "zlib",
+                "lazy-refcounts": false,
+                "refcount-bits": 16,
+                "corrupt": false,
+                "extended-l2": false
+            }
+        },
+        "full-backing-filename": "/state/noble-server-cloudimg-amd64.img",
+        "backing-filename": "/state/noble-server-cloudimg-amd64.img",
+        "dirty-flag": false
+    },
+    {
+        "virtual-size": 3758096384,
+        "filename": "/state/noble-server-cloudimg-amd64.img",
+        "cluster-size": 65536,
+        "format": "qcow2",
+        "actual-size": 607834112,
+        "format-specific": {
+            "type": "qcow2",
+            "data": {
+                "compat": "1.1",
+                "compression-type": "zlib",
+                "lazy-refcounts": false,
+                "refcount-bits": 16,
+                "corrupt": false,
+                "extended-l2": false
+            }
+        },
+        "dirty-flag": false
+    }
+]

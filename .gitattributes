@@ -1,0 +1,3 @@
+# Preserve exact bytes in the SHA-256 evidence manifest on every checkout.
+# No CRLF normalization, encoding conversion, ident expansion or clean/smudge filters.
+* -text !eol -filter -ident -working-tree-encoding
